@@ -86,7 +86,10 @@ input_dict = {
 input_df = pd.DataFrame([input_dict])
 
 # Reindex to match the exact column order/dtypes the pipeline was trained on
-input_df = input_df.reindex(columns=template_row.columns)
+categorical_cols = input_df.select_dtypes(include="object").columns.tolist()
+input_df = pd.get_dummies(input_df, columns=categorical_cols, drop_first=True)
+
+input_df = input_df.reindex(columns=template_row.columns, fill_value=0)
 for col in template_row.columns:
     input_df[col] = input_df[col].astype(template_row[col].dtype)
 
