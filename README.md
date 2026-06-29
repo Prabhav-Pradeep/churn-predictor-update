@@ -2,7 +2,7 @@
 
 A cost-sensitive churn prediction pipeline comparing Logistic Regression, Random Forest, LightGBM, and a soft-voting ensemble — with an interactive Streamlit app for live predictions and SHAP-based explanations.
 
-**Live demo:** [your-app-name.streamlit.app](#) *(update with your deployed URL)*
+**Live demo:** [https://telco-churn-predictor-1927.streamlit.app/](#)
 **Notebook:** [`notebooks/churn_pipeline.ipynb`](notebooks/churn_pipeline.ipynb)
 
 ---
@@ -117,7 +117,6 @@ The Streamlit app takes raw customer attributes through a form (no preprocessing
 - Risk classification at the cost-optimal threshold
 - A live SHAP waterfall explaining that specific prediction
 
-*(Add a screenshot or short GIF of the app here.)*
 ![App screenshot](3.png)
 ![App screenshot](2.png)
 ---
